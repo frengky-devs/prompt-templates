@@ -1,0 +1,10 @@
+{
+  "name": "prompt-templates",
+  "version": "0.1.0",
+  "description": "A prompt template library with a skill that writes short, checkable prompts for coding agents from facts it finds in your project.",
+  "author": {
+    "name": "Frengky Devs"
+  },
+  "repository": "https://github.com/frengky-devs/prompt-templates",
+  "license": "MIT"
+}

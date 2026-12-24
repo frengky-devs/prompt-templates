@@ -1,0 +1,12 @@
+.DS_Store
+# Local tool, editor and environment files.
+.env
+.env.*
+.claude/
+.idea/
+.vscode/
+# Working notes on changes to the library stay local.
+docs/
+# Filled prompts are about your own projects. They stay local too.
+prompts/*
+!prompts/.gitkeep

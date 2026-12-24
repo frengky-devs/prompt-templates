@@ -1,0 +1,14 @@
+{
+  "name": "prompt-templates",
+  "description": "The prompt template library and its prompt-builder skill.",
+  "owner": {
+    "name": "Frengky Devs"
+  },
+  "plugins": [
+    {
+      "name": "prompt-templates",
+      "source": "./",
+      "description": "A prompt template library with a skill that writes short, checkable prompts for coding agents from facts it finds in your project."
+    }
+  ]
+}
